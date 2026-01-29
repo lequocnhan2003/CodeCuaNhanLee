@@ -1,0 +1,28 @@
+.pro_Item {
+  display: flex;
+  color: white;
+  margin: 5px 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.pro_label {
+  width: 150px;
+  font-weight: 500;
+  padding: 10px;
+  text-transform: uppercase;
+  text-align: right;
+}
+.pg_percent {
+  padding: 10px;
+}
+.pg_bar {
+  flex: 1;
+
+  display: flex;
+  background-color: #e6e0e0;
+}
+.pg_red .pro_label {
+  background-color: #e54d4c;
+}
+.pg_red .pg_percent {
+  background-color: #f16c6c;
+}

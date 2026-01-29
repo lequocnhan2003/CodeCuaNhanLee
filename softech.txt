@@ -1,0 +1,22 @@
+Softech
+
+cách sử dụng git,đẩy code lên git
+
+bấm tổ hợp window + R; nhập "cmd" để mở terminal
+
+git config --global user.name lequocnhan2003, nhập name,email,password
+
+vô github vô profile, vô dấu + chọn new respository
+
+vô folder chính của code sau đó mở gitbash nhập git init,nếu ko hiện folder .git thì vào chế độ xem rồi hiện folder
+
+link ytb react
+https://www.youtube.com/playlist?list=PLLs4GJqXmqsywa85nhlPP3YBFcu8TzEr4
+
+link ytb html
+https://www.youtube.com/watch?v=jwlI8Ue7nc4&list=PLLs4GJqXmqswn2MU6_xJpeiQxLw15qapr
+
+bên js khai báo giá trị thì nó thuộc kiểu j cũng được nhưng bên ts phải khai báo kiểu dữ liệu cho giá trị khi đã định nghĩa,ví dụ khai báo string thì nó sẽ là string,bên ts quản lý nghiêm ngặt về kiểu dữ liệu,khai báo any thì nó sẽ nhận tất cả kiểu dữ liệu
+
+post code lên git
+https://www.youtube.com/watch?v=jVAeaIb-Kyg

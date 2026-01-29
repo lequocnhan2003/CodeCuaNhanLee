@@ -1,0 +1,5 @@
+/* Phần css trong index.css +app.css phạm vi là global 
+tức là tất cả component đều dùng được */
+.head {
+  color: red;
+}

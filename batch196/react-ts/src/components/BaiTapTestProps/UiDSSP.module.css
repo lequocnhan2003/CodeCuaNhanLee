@@ -1,0 +1,40 @@
+.theH2 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.block_ds {
+  gap: 20px;
+  display: flex;
+}
+.ds_item {
+  width: calc((100% - 60px) / 4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.theP {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.theimg {
+  width: 150px;
+  height: 150px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.percent {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: #e54d4c;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-bottom-left-radius: 6px;
+}

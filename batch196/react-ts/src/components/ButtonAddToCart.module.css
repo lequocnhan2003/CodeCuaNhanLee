@@ -1,0 +1,15 @@
+.button {
+  cursor: pointer;
+  background-color: #f80;
+  color: white;
+  border: none;
+  font-size: 20px;
+  padding: 5px 10px;
+}
+.button_den {
+  background-color: gray;
+  color: aliceblue;
+  padding: 10px 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
